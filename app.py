@@ -39,7 +39,7 @@ def signup():
             flash('User already exists!', 'error')
         else:
             users[username] = password
-            flash('Cadastro realizado com sucesso!', 'success')
+            flash('Sign Up successful!', 'success')
             return redirect(url_for('login'))
     
     return render_template('signup.html')
