@@ -1,20 +1,20 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: devopsgram-deployment
+  name: corsofelipe-deployment
 spec:
   replicas: 1
   selector:
     matchLabels:
-      app: devopsgram
+      app: corsofelipe
   template:
     metadata:
       labels:
-        app: devopsgram
+        app: corsofelipe
     spec:
       containers:
-      - name: devopsgram-container
-        image: felipeacezar/devopsgram:latest
+      - name: corsofelipe-container
+        image: felipeacezar/corsofelipe:latest
         imagePullPolicy: Always
         ports:
         - containerPort: 5000

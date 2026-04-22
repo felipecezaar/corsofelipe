@@ -5,7 +5,7 @@ metadata:
 spec:
   to:
     kind: Service
-    name: devopsgram-service
+    name: corsofelipe-service
   port:
     targetPort: 5000
   tls:
