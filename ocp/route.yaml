@@ -1,7 +1,7 @@
 apiVersion: route.openshift.io/v1
 kind: Route
 metadata:
-  name: devopsgram-route
+  name: corsofelipe-route
 spec:
   to:
     kind: Service
